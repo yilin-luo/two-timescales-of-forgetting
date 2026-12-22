@@ -5,6 +5,8 @@ Code for the main experiment of
 > **Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift**
 >
 > Yilin Luo\*, Jin Hwa Lee\*, Andrew M. Saxe, Antonio Sclocchi (\* equal contribution)
+>
+> ICLR 2027 · [arXiv](https://arxiv.org/abs/2611.33302) · [OpenReview](https://openreview.net/forum?id=AnVAiDj4v8)
 
 A transformer is pretrained on a synthetic hierarchical language, the Random Hierarchy Model
 (RHM), and then fine-tuned on a restricted version of the same language in which half of the
@@ -81,11 +83,12 @@ every symbol at every level. The fine-tuning grammar keeps 3 of them and deletes
 ## Citation
 
 ```bibtex
-@article{luo2026two,
-  title   = {Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift},
-  author  = {Luo, Yilin and Lee, Jin Hwa and Saxe, Andrew M. and Sclocchi, Antonio},
-  journal = {arXiv preprint},
-  year    = {2026}
+@inproceedings{luo2027two,
+  title     = {Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift},
+  author    = {Luo, Yilin and Lee, Jin Hwa and Saxe, Andrew M. and Sclocchi, Antonio},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=AnVAiDj4v8}
 }
 ```
 
